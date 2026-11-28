@@ -1,2 +1,3 @@
 # LabelCheck
-Aplicación web para la verificación y control del etiquetado de productos alimenticios. Permite realizar inspecciones, identificar incumplimientos, generar resultados y llevar un historial de revisiones para apoyar el control de calidad en la industria alimentaria.
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/6aaae163-fcb5-41d2-a005-32adef17f40a" />
+
